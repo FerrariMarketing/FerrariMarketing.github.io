@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.vscode/
+.idea/
+_download-fonts.ps1
+_make-og.py
+__pycache__/
+*.pyc
